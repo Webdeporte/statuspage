@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 1004,
-    "timeDay": 930,
-    "timeWeek": 1185,
-    "timeMonth": 1167,
-    "timeYear": 1019,
+    "time": 1005,
+    "timeDay": 1057,
+    "timeWeek": 1207,
+    "timeMonth": 1171,
+    "timeYear": 1020,
     "dailyMinutesDown": {
       "2026-01-08": 38,
       "2026-06-14": 82
@@ -26,18 +26,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.webdeporte.com.ico",
     "slug": "webdeporte-prestashop",
     "status": "down",
-    "uptime": "67.90%",
+    "uptime": "67.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 305,
-    "timeDay": 195,
-    "timeWeek": 248,
-    "timeMonth": 255,
-    "timeYear": 290,
+    "timeDay": 228,
+    "timeWeek": 253,
+    "timeMonth": 254,
+    "timeYear": 289,
     "dailyMinutesDown": {
-      "2026-12-31": 238,
+      "2027-01-01": 253,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -400,8 +401,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -410,16 +410,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/sso.zeltik.es.ico",
     "slug": "sso",
     "status": "up",
-    "uptime": "98.37%",
+    "uptime": "98.38%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.44%",
     "uptimeYear": "94.60%",
     "time": 906,
-    "timeDay": 841,
-    "timeWeek": 1074,
-    "timeMonth": 1067,
-    "timeYear": 967,
+    "timeDay": 896,
+    "timeWeek": 1073,
+    "timeMonth": 1068,
+    "timeYear": 968,
     "dailyMinutesDown": {
       "2026-05-02": 876,
       "2026-05-01": 1440,
@@ -457,9 +457,9 @@
     "uptimeMonth": "99.45%",
     "uptimeYear": "99.86%",
     "time": 281,
-    "timeDay": 194,
-    "timeWeek": 241,
-    "timeMonth": 239,
+    "timeDay": 218,
+    "timeWeek": 245,
+    "timeMonth": 240,
     "timeYear": 279,
     "dailyMinutesDown": {
       "2026-04-13": 105,
@@ -473,7 +473,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficina.twelvepadelzenter.com.ico",
     "slug": "twelvepadelzenter",
     "status": "down",
-    "uptime": "54.48%",
+    "uptime": "54.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -486,7 +486,6 @@
     "dailyMinutesDown": {
       "2026-01-03": 851,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
       "2026-05-02": 876,
       "2026-05-01": 1440,
       "2026-04-30": 1440,
@@ -532,7 +531,8 @@
       "2026-03-21": 1440,
       "2026-03-20": 1440,
       "2026-03-19": 1381,
-      "2026-12-31": 238,
+      "2027-01-01": 253,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -779,7 +779,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 238,
+      "2027-01-01": 253,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1142,8 +1143,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1152,16 +1152,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficina.ureca.es.ico",
     "slug": "ureca",
     "status": "up",
-    "uptime": "19.64%",
-    "uptimeDay": "51.90%",
-    "uptimeWeek": "7.41%",
-    "uptimeMonth": "0.00%",
-    "uptimeYear": "0.14%",
-    "time": 517,
-    "timeDay": 517,
-    "timeWeek": 517,
-    "timeMonth": 517,
-    "timeYear": 517,
+    "uptime": "19.68%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "21.85%",
+    "uptimeMonth": "3.12%",
+    "uptimeYear": "0.42%",
+    "time": 513,
+    "timeDay": 505,
+    "timeWeek": 513,
+    "timeMonth": 513,
+    "timeYear": 513,
     "dailyMinutesDown": {
       "2026-12-30": 931,
       "2026-12-29": 1440,
@@ -1525,8 +1525,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1535,7 +1534,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/club.zeltik.es.ico",
     "slug": "zeltik",
     "status": "down",
-    "uptime": "28.61%",
+    "uptime": "28.59%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -1546,7 +1545,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 253,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1909,8 +1909,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1919,16 +1918,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficinarecpadel.xestos.es.ico",
     "slug": "recpadel",
     "status": "down",
-    "uptime": "45.99%",
+    "uptime": "45.97%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "24.28%",
-    "time": 769,
+    "uptimeYear": "24.00%",
+    "time": 771,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 837,
+    "timeYear": 841,
     "dailyMinutesDown": {
       "2026-03-12": 848,
       "2026-03-11": 1440,
@@ -1981,7 +1980,8 @@
       "2026-03-21": 1440,
       "2026-03-20": 1440,
       "2026-03-19": 1381,
-      "2026-12-31": 239,
+      "2027-01-01": 253,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2228,7 +2228,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2591,8 +2592,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -2612,7 +2612,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2975,8 +2976,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -2996,7 +2996,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -3359,8 +3360,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -3369,7 +3369,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficina.casinocoruna.xestos.es.ico",
     "slug": "casinocoruna",
     "status": "down",
-    "uptime": "16.09%",
+    "uptime": "16.08%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -3380,7 +3380,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -3743,8 +3744,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -3753,7 +3753,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficina.mercantilvigo.xestos.es.ico",
     "slug": "mercantilvigo",
     "status": "down",
-    "uptime": "17.83%",
+    "uptime": "17.82%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -3764,7 +3764,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -4127,8 +4128,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -4137,7 +4137,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficina.padelbao.xestos.es.ico",
     "slug": "padelbao",
     "status": "down",
-    "uptime": "6.86%",
+    "uptime": "6.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -4148,7 +4148,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -4511,8 +4512,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -4527,10 +4527,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.62%",
     "time": 342,
-    "timeDay": 436,
-    "timeWeek": 355,
-    "timeMonth": 355,
-    "timeYear": 350,
+    "timeDay": 263,
+    "timeWeek": 343,
+    "timeMonth": 353,
+    "timeYear": 349,
     "dailyMinutesDown": {
       "2026-02-18": 130,
       "2026-02-19": 382,
@@ -4553,15 +4553,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/reservas.twelvepadelzenter.com.ico",
     "slug": "reservas-12zenter",
     "status": "down",
-    "uptime": "87.43%",
+    "uptime": "87.37%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "47.87%",
+    "uptimeYear": "47.60%",
     "time": 316,
-    "timeDay": 195,
-    "timeWeek": 247,
-    "timeMonth": 254,
+    "timeDay": 226,
+    "timeWeek": 252,
+    "timeMonth": 252,
     "timeYear": 305,
     "dailyMinutesDown": {
       "2026-02-18": 129,
@@ -4570,7 +4570,8 @@
       "2026-02-24": 67,
       "2026-04-03": 43,
       "2026-04-08": 59,
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -4769,11 +4770,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pos.recpadel.xestos.es.ico",
     "slug": "tpv-recpadel",
     "status": "down",
-    "uptime": "80.41%",
+    "uptime": "80.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "18.99%",
+    "uptimeYear": "18.71%",
     "time": 1063,
     "timeDay": 0,
     "timeWeek": 0,
@@ -4790,7 +4791,8 @@
       "2026-03-09": 1440,
       "2026-03-08": 1440,
       "2026-03-07": 195,
-      "2026-12-31": 239,
+      "2027-01-01": 254,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
